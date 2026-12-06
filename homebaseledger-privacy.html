@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>HomebaseLedger Privacy Policy — Draft</title>
+  <link rel="stylesheet" href="policy.css">
+</head>
+<body>
+
+<aside class="draft-banner">
+  <strong>DRAFT, attorney review required</strong>
+  <span>This page is a working draft. It is not a published privacy policy and is not legal advice. Do not post it, or enter its URL in App Store Connect, until an attorney has reviewed it and the placeholders have been filled.</span>
+</aside>
+
+<nav class="crumbs"><a href="suite-privacy-policy.html">Ledger Suite</a> · HomebaseLedger</nav>
+<h1>HomebaseLedger Privacy Policy</h1>
+<nav class="toc" aria-label="Contents"><strong>Contents</strong><ul><li><a href="#1-who-we-are">1. Who we are</a></li><li><a href="#2-summary">2. Summary</a></li><li><a href="#3-data-homebaseledger-stores">3. Data HomebaseLedger stores</a></li><li><a href="#4-where-it-lives">4. Where it lives</a></li><li><a href="#5-lease-reading-on-device">5. Lease reading (on-device)</a></li><li><a href="#6-sharing-with-other-suite-apps">6. Sharing with other suite apps</a></li><li><a href="#7-calendar-notifications-tips-and-exports">7. Calendar, notifications, tips, and exports</a></li><li><a href="#8-deletion">8. Deletion</a></li><li><a href="#9-children-changes-and-contact">9. Children, changes, and contact</a></li></ul></nav>
+<ul><li><strong>Operator:</strong> <code class="ph">[LEGAL ENTITY NAME]</code></li><li><strong>Contact:</strong> <code class="ph">[CONTACT EMAIL]</code></li><li><strong>Effective date:</strong> <code class="ph">[EFFECTIVE DATE]</code></li><li><strong>Governing law:</strong> <code class="ph">[GOVERNING STATE]</code></li><li><strong>Drafted:</strong> 6 December 2026 (Europe/Vienna)</li></ul>
+<p>This policy is for <strong>HomebaseLedger</strong>, the rental and flip app in the Ledger Suite. A <a href="suite-privacy-policy.html">suite-wide policy</a> covers practices shared by all four apps. If this policy and the umbrella policy differ on a HomebaseLedger-specific point, this policy controls.</p>
+<p>Related apps: <a href="wingledger-privacy.html">WingLedger</a>, <a href="flighthourledger-privacy.html">FlightHourLedger</a>, <a href="reagentledger-privacy.html">REAgentLedger</a>.</p>
+<h2 id="1-who-we-are">1. Who we are</h2>
+<p><code class="ph">[LEGAL ENTITY NAME]</code> publishes HomebaseLedger. “We” means <code class="ph">[LEGAL ENTITY NAME]</code>. The app runs on iPhone, iPad, and Mac. It does not require an account with us.</p>
+<h2 id="2-summary">2. Summary</h2>
+<p>HomebaseLedger stores property, lease, and flip records on your device, behind a Face ID gate, and can sync them through <strong>your private iCloud</strong> (CloudKit) and the on-device App Group used by the suite. We do not operate a server for this app, cannot open your private CloudKit database, do not show ads, do not include an analytics SDK, do not sell your data, and do not track you across other companies’ apps or sites. Lease reading runs <strong>on your device</strong>. You confirm every field that is saved. Tenant names and property street addresses are sealed.</p>
+<h2 id="3-data-homebaseledger-stores">3. Data HomebaseLedger stores</h2>
+<p>You provide this information, or it is read from a file you import or from a shared suite record you accept from REAgentLedger.</p>
+<ul><li><strong>Properties:</strong> a nickname; city and state; a street address (sealed); ownership and use phase (rental, flip, or a flip that became a rental); purchase and related dates; loan details if you enter them (sealed; the design is not to store full bank account numbers).</li><li><strong>Tenancies and leases:</strong> tenant names and contact details (sealed), rent and dates, deposits, notice deadlines, and other lease terms you confirm. The lease PDF is stored once in the suite document index.</li><li><strong>Flips:</strong> deal-sheet figures (purchase, rehab budget, after-repair value, holding months), rehab lines, contractor payments, draws, permits, holding costs, and before-and-after photos you attach. Tax flags in the app are education for a CPA, not advice.</li><li><strong>Rental ledgers and tax worksheets:</strong> income and expense rows, personal-use day counts, short-term stay figures, Schedule E-style lines, and REPS hours, including hours tagged as a spouse’s if they were received that way.</li><li><strong>Documents and photos:</strong> leases, receipts, rehab photos, and other files you attach.</li><li><strong>Imports:</strong> booking or payout CSVs (for example, files you export from a listing platform), PDFs, and camera scans. The app does not log in to those platforms.</li><li><strong>Help progress:</strong> tutorial identifiers and on/off flags only.</li></ul>
+<p>The app is designed never to store Social Security numbers or bank or card account numbers. Sample data shipped for testing is fictional and contains no real addresses or people.</p>
+<h2 id="4-where-it-lives">4. Where it lives</h2>
+<ul><li><strong>On your device</strong> in HomebaseLedger’s private store, plus shared models in the suite store.</li><li><strong>In the on-device App Group,</strong> so other suite apps on the same device can read shared property, lease, and hours facts they are allowed to read.</li><li><strong>In your private iCloud,</strong> using the suite CloudKit container and HomebaseLedger’s own container, when sync is on.</li><li><strong>iCloud Keychain</strong> holds the suite key that seals street addresses, tenant names and contacts, and similar fields <strong>before</strong> they are stored or synced.</li><li><strong>Your Calendar</strong> may receive deadline entries (renewal notice, lease end, and similar) with reminders. Titles and notification text are designed not to show amounts or tenant names on the lock screen.</li><li><strong>Not used:</strong> a developer server, an analytics SDK, or Location Services.</li></ul>
+<h2 id="5-lease-reading-on-device">5. Lease reading (on-device)</h2>
+<p>When you import a lease from Files, Mail, the Share sheet, or the camera:</p>
+<ol><li>PDFKit reads text already in the PDF. Pages with almost no text are treated as scans.</li><li>Vision reads scanned pages and camera captures, on the device.</li><li>Apple Foundation Models, on devices that support them, may propose fields from each page.</li><li>Text rules fill gaps. If two methods disagree, you pick. A number proposed by a model is <strong>dropped</strong> unless it appears on the page cited.</li><li>You confirm each field, or confirm all found fields. Only confirmed fields are saved. Missing fields stay blank.</li></ol>
+<p>Nothing in that pipeline is uploaded to us, and it does not use an app-paid cloud AI in the default design.</p>
+<h2 id="6-sharing-with-other-suite-apps">6. Sharing with other suite apps</h2>
+<ul><li><strong>From REAgentLedger:</strong> you can accept a closed purchase or a brokered lease in one tap. The link carries only an identifier. Both apps use the same shared record. Property ownership in the shared store moves to HomebaseLedger once the property is owned.</li><li><strong>To REAgentLedger:</strong> a vacancy can open a leasing job; a rental or flip can be handed off to be listed for sale.</li><li><strong>To WingLedger:</strong> lease income, flip results, and tax worksheets can be read for planning and a CPA package. A crash-pad lease can be labeled as a non-deductible personal commuting expense.</li><li>Properties already in the shared store can be added without re-typing them.</li><li>A spouse can run their own copy under their Apple ID and send selected records (for example, a REPS hours log) by a CloudKit share you or they can revoke, or by an encrypted file. Those records stay tagged as theirs. Your records are not visible to them unless they were included.</li></ul>
+<h2 id="7-calendar-notifications-tips-and-exports">7. Calendar, notifications, tips, and exports</h2>
+<p>With your permission, the app writes deadline events and local reminders. Remote notification capability, where enabled, is for CloudKit sync, not marketing.</p>
+<p>You can view documents with Quick Look and share files you choose to export. Optional tips use StoreKit. Apple processes the payment. We do not receive your card number. There are no ads.</p>
+<h2 id="8-deletion">8. Deletion</h2>
+<p>You can edit or delete records in the app. Deleting the app removes local data on that device. Data in your private iCloud may remain until you remove it from Apple ID iCloud storage for the app, or until an in-app delete-all control (planned if not present in a given build) also clears CloudKit records. You can revoke a spouse share.</p>
+<p>We cannot see your records, so we cannot delete them from here. For help finding the controls, write to <code class="ph">[CONTACT EMAIL]</code>. Do not email us tenant lists, lease PDFs, or account numbers.</p>
+<h2 id="9-children-changes-and-contact">9. Children, changes, and contact</h2>
+<p>HomebaseLedger is for adult property owners. It is not directed at children under 13. We do not knowingly collect personal information from children under 13. Tenant records may include names of household members you enter; that is your entry, sealed in the store.</p>
+<p>Changes, contact, and governing law: <code class="ph">[CONTACT EMAIL]</code>, <code class="ph">[LEGAL ENTITY NAME]</code>, <code class="ph">[GOVERNING STATE]</code>, effective <code class="ph">[EFFECTIVE DATE]</code>. See also the <a href="suite-privacy-policy.html">suite policy</a>.</p>
+
+<footer>
+  <p>Operator: <code class="ph">[LEGAL ENTITY NAME]</code> · Contact: <code class="ph">[CONTACT EMAIL]</code> · Effective date: <code class="ph">[EFFECTIVE DATE]</code> · Governing law: <code class="ph">[GOVERNING STATE]</code></p>
+  <p><em>Draft only. Attorney review required. This document is not legal advice.</em></p>
+  <p><a href="suite-privacy-policy.html">Suite policy</a> ·
+     <a href="wingledger-privacy.html">WingLedger</a> ·
+     <a href="flighthourledger-privacy.html">FlightHourLedger</a> ·
+     <a href="reagentledger-privacy.html">REAgentLedger</a> ·
+     <a href="homebaseledger-privacy.html">HomebaseLedger</a></p>
+</footer>
+
+</body>
+</html>

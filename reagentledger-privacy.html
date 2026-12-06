@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>REAgentLedger Privacy Policy — Draft</title>
+  <link rel="stylesheet" href="policy.css">
+</head>
+<body>
+
+<aside class="draft-banner">
+  <strong>DRAFT, attorney review required</strong>
+  <span>This page is a working draft. It is not a published privacy policy and is not legal advice. Do not post it, or enter its URL in App Store Connect, until an attorney has reviewed it and the placeholders have been filled.</span>
+</aside>
+
+<nav class="crumbs"><a href="suite-privacy-policy.html">Ledger Suite</a> · REAgentLedger</nav>
+<h1>REAgentLedger Privacy Policy</h1>
+<nav class="toc" aria-label="Contents"><strong>Contents</strong><ul><li><a href="#1-who-we-are">1. Who we are</a></li><li><a href="#2-summary">2. Summary</a></li><li><a href="#3-data-reagentledger-stores">3. Data REAgentLedger stores</a></li><li><a href="#4-where-it-lives">4. Where it lives</a></li><li><a href="#5-sharing-with-other-suite-apps">5. Sharing with other suite apps</a></li><li><a href="#6-spouse-sharing-calendar-and-notifications">6. Spouse sharing, calendar, and notifications</a></li><li><a href="#7-on-device-ai-exports-and-tips">7. On-device AI, exports, and tips</a></li><li><a href="#8-deletion">8. Deletion</a></li><li><a href="#9-children-changes-and-contact">9. Children, changes, and contact</a></li></ul></nav>
+<ul><li><strong>Operator:</strong> <code class="ph">[LEGAL ENTITY NAME]</code></li><li><strong>Contact:</strong> <code class="ph">[CONTACT EMAIL]</code></li><li><strong>Effective date:</strong> <code class="ph">[EFFECTIVE DATE]</code></li><li><strong>Governing law:</strong> <code class="ph">[GOVERNING STATE]</code></li><li><strong>Drafted:</strong> 6 December 2026 (Europe/Vienna)</li></ul>
+<p>This policy is for <strong>REAgentLedger</strong>, the real-estate agent app in the Ledger Suite. A <a href="suite-privacy-policy.html">suite-wide policy</a> covers practices shared by all four apps. If this policy and the umbrella policy differ on a REAgentLedger-specific point, this policy controls.</p>
+<p>Related apps: <a href="wingledger-privacy.html">WingLedger</a>, <a href="flighthourledger-privacy.html">FlightHourLedger</a>, <a href="homebaseledger-privacy.html">HomebaseLedger</a>.</p>
+<p>The full REAgentLedger Xcode project was not available on the machine that prepared this draft. The statements below are limited to <strong>known facts</strong> about the existing app, plus the suite design that will connect it to the other three apps. Those known facts should be re-checked against the project on the Mac before this policy is published.</p>
+<h2 id="1-who-we-are">1. Who we are</h2>
+<p><code class="ph">[LEGAL ENTITY NAME]</code> publishes REAgentLedger. “We” means <code class="ph">[LEGAL ENTITY NAME]</code>. The app runs on iPhone, iPad, and Mac. It does not require an account with us.</p>
+<h2 id="2-summary">2. Summary</h2>
+<p>REAgentLedger stores your business records on your device, behind a Face ID gate as designed for the suite, and can sync them through <strong>your private iCloud</strong> (CloudKit). A local profile kept in UserDefaults is <strong>not</strong> synced. We do not operate a server for this app, cannot open your private CloudKit database, do not include analytics or other third-party SDKs, do not use Location Services, do not show ads, do not sell your data, and do not track you across other companies’ apps or sites.</p>
+<h2 id="3-data-reagentledger-stores">3. Data REAgentLedger stores</h2>
+<p>As known from the existing app, the on-device store (SwiftData) may include:</p>
+<ul><li><strong>Deals</strong> and <strong>leads</strong> you enter, including notes and key dates.</li><li><strong>Sphere contacts:</strong> name and notes only (as known). If you later type a phone number or email into a record, that is your entry, stored on the device and, if sync is on, in your private iCloud.</li><li><strong>Touches,</strong> <strong>time</strong> entries, and <strong>templates</strong>.</li><li><strong>Expenses,</strong> including <strong>receipt photos</strong> you capture or pick.</li><li><strong>Typed mileage</strong> (a number you enter, not a GPS track).</li><li><strong>Key dates</strong> you track, which may also create local notifications.</li></ul>
+<p>A <strong>profile</strong> in UserDefaults stays on that device and is not synced with iCloud.</p>
+<p>You may share a contact by <strong>vCard QR code</strong>. That share happens only when you display or send it. We do not upload the vCard.</p>
+<p>The suite design also uses the shared suite store for property records while a property is a listing or a deal (HomebaseLedger becomes the owner of that shared record once the property is owned). Street addresses in the shared store are sealed. The apps are designed not to store Social Security numbers or bank or card account numbers.</p>
+<p>Help and tutorial progress, once HelpKit is shipped in this app, is limited to tutorial identifiers and on/off flags.</p>
+<h2 id="4-where-it-lives">4. Where it lives</h2>
+<ul><li><strong>On your device</strong> in the app’s SwiftData store, plus the unsynced UserDefaults profile.</li><li><strong>In your private iCloud</strong> (CloudKit) for the records that sync.</li><li><strong>In the on-device App Group</strong> for shared suite facts, after the suite connection is in place, so WingLedger and HomebaseLedger can read what they are allowed to read.</li><li><strong>iCloud Keychain</strong> holds the suite key that seals sensitive shared fields.</li><li><strong>Local notifications</strong> stay on the device.</li><li><strong>Camera and photos</strong> are used when you take or choose a receipt image. Images stay under your control in the app’s store and, if those records sync, in your private iCloud — not on a server we operate.</li><li><strong>Not used (as known):</strong> developer servers, analytics or other third-party SDKs, or Location Services.</li></ul>
+<h2 id="5-sharing-with-other-suite-apps">5. Sharing with other suite apps</h2>
+<p>After the suite connection ships:</p>
+<ul><li><strong>To HomebaseLedger:</strong> a closed purchase can be added as an owned property in one tap; a lease you broker can be handed off as a tenancy; a vacancy or a request to list a property for sale can open the other app. Links carry <strong>only an identifier</strong>, not a copy of the file. Both apps read the same shared property record.</li><li><strong>To WingLedger:</strong> commissions, brokerage splits, and business expenses can feed Schedule C worksheets; shared property records can feed Schedule E. Read-only.</li><li><strong>Agent hours</strong> you log can count toward a REPS hours log in HomebaseLedger, tagged by person so a spouse’s hours stay theirs.</li><li>A newly installed suite app can detect the shared store and offer a confirm screen so facts are not typed twice.</li></ul>
+<p>Existing REAgentLedger records stay in this app’s store. A one-time migration may copy shared facts into the shared store without deleting the old store, after you turn sharing on.</p>
+<h2 id="6-spouse-sharing-calendar-and-notifications">6. Spouse sharing, calendar, and notifications</h2>
+<p>If you use the suite’s spouse-sharing features, you choose what to send (for example, a REPS hours log or a date-range export): a live CloudKit share to the other person’s Apple ID, which you can revoke, or a one-time encrypted file. Their app imports those records tagged as theirs. Your other records stay invisible to them unless you included them. Health data from FlightHourLedger is never part of this path.</p>
+<p>The app may set <strong>local notifications</strong> for follow-ups and key dates you ask it to track. Suite calendar entries, when this app is connected to the shared calendar helper, are tagged so updates do not create duplicates. Notification text is designed not to show amounts on the lock screen.</p>
+<h2 id="7-on-device-ai-exports-and-tips">7. On-device AI, exports, and tips</h2>
+<p>Receipt images are stored because you attached them. On-device text recognition may be used in the suite’s import tools when those tools are present in a build; extracted fields are drafts you confirm. There is no app-paid cloud AI in the default suite design, and no third-party SDK as known.</p>
+<p>Exports and shares you start (including a vCard QR, a file you send, or a CloudKit share) go only where you send them.</p>
+<p>Optional tips use StoreKit. Apple processes the payment. We do not receive your card number. There are no ads.</p>
+<h2 id="8-deletion">8. Deletion</h2>
+<p>You can edit or delete records in the app. Deleting the app removes local data on that device, including the unsynced UserDefaults profile. Data in your private iCloud may remain until you remove it from Apple ID iCloud storage for the app, or until an in-app delete-all control (to be confirmed in the Mac project and planned for the suite if it is not already present) also clears CloudKit records. You can revoke a spouse share.</p>
+<p>We cannot see your records, so we cannot delete them from here. For help finding the controls, write to <code class="ph">[CONTACT EMAIL]</code>. Do not email us client lists, account numbers, or government identifiers.</p>
+<h2 id="9-children-changes-and-contact">9. Children, changes, and contact</h2>
+<p>REAgentLedger is a business app for adults. It is not directed at children under 13. We do not knowingly collect personal information from children under 13.</p>
+<p>Changes, contact, and governing law: <code class="ph">[CONTACT EMAIL]</code>, <code class="ph">[LEGAL ENTITY NAME]</code>, <code class="ph">[GOVERNING STATE]</code>, effective <code class="ph">[EFFECTIVE DATE]</code>. See also the <a href="suite-privacy-policy.html">suite policy</a>.</p>
+
+<footer>
+  <p>Operator: <code class="ph">[LEGAL ENTITY NAME]</code> · Contact: <code class="ph">[CONTACT EMAIL]</code> · Effective date: <code class="ph">[EFFECTIVE DATE]</code> · Governing law: <code class="ph">[GOVERNING STATE]</code></p>
+  <p><em>Draft only. Attorney review required. This document is not legal advice.</em></p>
+  <p><a href="suite-privacy-policy.html">Suite policy</a> ·
+     <a href="wingledger-privacy.html">WingLedger</a> ·
+     <a href="flighthourledger-privacy.html">FlightHourLedger</a> ·
+     <a href="reagentledger-privacy.html">REAgentLedger</a> ·
+     <a href="homebaseledger-privacy.html">HomebaseLedger</a></p>
+</footer>
+
+</body>
+</html>
